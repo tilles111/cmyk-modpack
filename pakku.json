@@ -1,0 +1,30 @@
+{
+    "name": "CMYK",
+    "version": "0.1.0",
+    "description": "Placeholder",
+    "author": "Tilles",
+    "overrides": [
+        "config",
+        "configureddefaults",
+        "kubejs",
+        "!kubejs/probe/",
+        "!kubejs/modpackData/**",
+        "kubejs/modpackData/*.txt",
+        "!resourcepacks",
+        "config"
+    ],
+    "server_overrides": [
+        "!kubejs/assets",
+        "forge-auto-install.txt",
+        "generate_auto_installation_file.bat",
+        "minecraft_server.jar",
+        "server.properties",
+        "server_starter.conf"
+    ],
+    "projects": {
+        "probejs": {
+            "side": "CLIENT",
+            "export": false
+        }
+    }
+}
