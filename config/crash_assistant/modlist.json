@@ -29,6 +29,14 @@
     "curseForgeHash": 3551532297,
     "modrinthHash": "81cf0e668f991f83ac8820c386fbd6c9c3602246"
   },
+  "architects_palette-neoforge-1.21.1-1.4.0-beta.5.jar": {
+    "jarName": "architects_palette-neoforge-1.21.1-1.4.0-beta.5.jar",
+    "modId": "architects_palette",
+    "name": "Architects Palette",
+    "version": "1.4.0-beta.5",
+    "curseForgeHash": 3252402485,
+    "modrinthHash": "d03842aecd0173edaabd4dd66e22103a5c0f2597"
+  },
   "attributefix-neoforge-1.21.1-21.1.3.jar": {
     "jarName": "attributefix-neoforge-1.21.1-21.1.3.jar",
     "modId": "attributefix",
@@ -93,6 +101,14 @@
     "curseForgeHash": 1382537204,
     "modrinthHash": "39952f4de65df780cf68ab0fd2f3d44a53d855f2"
   },
+  "curios-neoforge-9.5.1+1.21.1.jar": {
+    "jarName": "curios-neoforge-9.5.1+1.21.1.jar",
+    "modId": "curios",
+    "name": "Curios API",
+    "version": "9.5.1+1.21.1",
+    "curseForgeHash": 933317947,
+    "modrinthHash": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4"
+  },
   "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar": {
     "jarName": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
     "modId": "dynamic_fps",
@@ -156,6 +172,14 @@
     "version": "3.3.6",
     "curseForgeHash": 1826892767,
     "modrinthHash": "d017e2bb57af33bb8985e759ac929289da05ea4d"
+  },
+  "guideme-21.1.17.jar": {
+    "jarName": "guideme-21.1.17.jar",
+    "modId": "guideme",
+    "name": "GuideME",
+    "version": "21.1.17",
+    "curseForgeHash": 1791437247,
+    "modrinthHash": "060e374f578db694a0b8f3ad409bd424cae86359"
   },
   "ImmediatelyFast-NeoForge-1.6.11+1.21.1.jar": {
     "jarName": "ImmediatelyFast-NeoForge-1.6.11+1.21.1.jar",
@@ -226,6 +250,14 @@
     "curseForgeHash": 1435868219,
     "modrinthHash": "56243df705c150933642f7108b0d882322147d63"
   },
+  "Modern-Industrialization-2.5.5.jar": {
+    "jarName": "Modern-Industrialization-2.5.5.jar",
+    "modId": "modern_industrialization",
+    "name": "Modern Industrialization",
+    "version": "2.5.5",
+    "curseForgeHash": 840650878,
+    "modrinthHash": "5ad80397df3fb950196f40a7ea716bf90eabda16"
+  },
   "modernfix-neoforge-5.27.20+mc1.21.1.jar": {
     "jarName": "modernfix-neoforge-5.27.20+mc1.21.1.jar",
     "modId": "modernfix",
@@ -233,6 +265,14 @@
     "version": "5.27.20+mc1.21.1",
     "curseForgeHash": 1865123537,
     "modrinthHash": "bc1a70e72e7dba8a3ff41404765fdd03a7ac6575"
+  },
+  "modonomicon-1.21.1-neoforge-1.120.4.jar": {
+    "jarName": "modonomicon-1.21.1-neoforge-1.120.4.jar",
+    "modId": "modonomicon",
+    "name": "Modonomicon",
+    "version": "1.120.4",
+    "curseForgeHash": 3586170747,
+    "modrinthHash": "1377fec77ba0cb3e4adda0da9ce2f14847e21e40"
   },
   "MouseTweaks-neoforge-mc1.21-2.26.1.jar": {
     "jarName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
@@ -290,6 +330,14 @@
     "curseForgeHash": 3206533594,
     "modrinthHash": "b03d05495be28d8cef7a34872941bb8d703d60e6"
   },
+  "revelationary-neoforge-1.5.0+1.21.1.jar": {
+    "jarName": "revelationary-neoforge-1.5.0+1.21.1.jar",
+    "modId": "revelationary",
+    "name": "Revelationary",
+    "version": "1.5.0+1.21.1",
+    "curseForgeHash": 1656313592,
+    "modrinthHash": "e87eb734a2e549e73b91ad1dd0cfa024208e47cd"
+  },
   "Searchables-neoforge-1.21.1-1.0.2.jar": {
     "jarName": "Searchables-neoforge-1.21.1-1.0.2.jar",
     "modId": "searchables",
@@ -346,6 +394,14 @@
     "curseForgeHash": 2527579799,
     "modrinthHash": "5d014d031fa77ab600e07835b032ef4dcb79b442"
   },
+  "spectrum-1.12.1-1.21.1-neo.jar": {
+    "jarName": "spectrum-1.12.1-1.21.1-neo.jar",
+    "modId": "spectrum",
+    "name": "Spectrum",
+    "version": "1.12.1-1.21.1-neo",
+    "curseForgeHash": 3023759671,
+    "modrinthHash": "a1dd8006d158b6f1e55c5be0ac0bc9d3f175167c"
+  },
   "structureessentials-1.21.1-5.0.jar": {
     "jarName": "structureessentials-1.21.1-5.0.jar",
     "modId": "structureessentials",
@@ -361,6 +417,14 @@
     "version": "0.4.3.6",
     "curseForgeHash": 1338619755,
     "modrinthHash": "4a1f4307fc8dea95667fe88c8d39f87e2b370643"
+  },
+  "Twigs-1.21.1-3.1.2.jar": {
+    "jarName": "Twigs-1.21.1-3.1.2.jar",
+    "modId": "twigs",
+    "name": "Twigs",
+    "version": "1.21.1-3.1.2",
+    "curseForgeHash": 2667977618,
+    "modrinthHash": "528c54b099afc36ae50c408ce9bfb78a28bdea8b"
   },
   "xaerominimap-neoforge-1.21.1-26.4.2.jar": {
     "jarName": "xaerominimap-neoforge-1.21.1-26.4.2.jar",
