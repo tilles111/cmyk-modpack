@@ -1,0 +1,11 @@
+/fill ~-10 ~-10 ~-10 ~10 ~10 ~10 air replace minecraft:gravel
+/fill ~-10 ~-10 ~-10 ~10 ~10 ~10 air replace minecraft:coarse_dirt
+/tick sprint 1d
+/gamerule randomTickSpeed 3000
+/gamerule randomTickSpeed 3
+/gamemode survival
+/gamemode creative
+/gamemode spectator
+/gamemode creative
+/gamemode survival
+/gamemode creative
