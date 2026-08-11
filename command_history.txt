@@ -9,3 +9,34 @@
 /gamemode creative
 /gamemode survival
 /gamemode creative
+/gamemode survival
+/gamemode creative
+/enchant Tilles minecraft:efficiency 5
+/enchant Tilles minecraft:sharpness 5
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/time set 18000
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/give Tilles modern_industrialization:steam_mining_drill
+/give Tilles coal 62
+/enchant Tilles minecraft:efficiency 5
+/time set 0
+/time set noon
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/time set 0
+/gamemode spectator\
+/gamemode spectator
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode spectator
+/gamemode creative

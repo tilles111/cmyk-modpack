@@ -1,0 +1,15 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hv"
+	group: "0E9A32F4BE034A61"
+	icon: {
+		id: "modern_industrialization:turbo_machine_hull"
+	}
+	id: "5DD7A7C89E7D93E7"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [ ]
+}

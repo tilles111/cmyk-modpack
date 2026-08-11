@@ -1,0 +1,15 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lv"
+	group: "0E9A32F4BE034A61"
+	icon: {
+		id: "modern_industrialization:basic_machine_hull"
+	}
+	id: "3CBB52CD9D7B4A95"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+}

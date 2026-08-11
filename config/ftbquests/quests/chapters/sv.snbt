@@ -1,0 +1,15 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sv"
+	group: "0E9A32F4BE034A61"
+	icon: {
+		id: "modern_industrialization:quantum_machine_hull"
+	}
+	id: "170F436196A9C1DB"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [ ]
+}

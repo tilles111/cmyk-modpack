@@ -1,0 +1,15 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mv"
+	group: "0E9A32F4BE034A61"
+	icon: {
+		id: "modern_industrialization:advanced_machine_hull"
+	}
+	id: "6D924687A3AC49FA"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+}
