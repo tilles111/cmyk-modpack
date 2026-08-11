@@ -135,3 +135,5 @@ config/xaerominimap_entities.json
 instance.json
 instance.png
 /generated
+config/iris.properties
+config/zfastnoise.mixin.properties

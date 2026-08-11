@@ -1,21 +1,3 @@
-/fill ~-10 ~-10 ~-10 ~10 ~10 ~10 air replace minecraft:gravel
-/fill ~-10 ~-10 ~-10 ~10 ~10 ~10 air replace minecraft:coarse_dirt
-/tick sprint 1d
-/gamerule randomTickSpeed 3000
-/gamerule randomTickSpeed 3
-/gamemode survival
-/gamemode creative
-/gamemode spectator
-/gamemode creative
-/gamemode survival
-/gamemode creative
-/gamemode survival
-/gamemode creative
-/enchant Tilles minecraft:efficiency 5
-/enchant Tilles minecraft:sharpness 5
-/gamemode survival
-/gamemode creative
-/gamemode survival
 /gamemode creative
 /time set 18000
 /gamemode survival
@@ -39,4 +21,30 @@
 /gamemode survival
 /gamemode creative
 /gamemode spectator
+/gamemode creative
+/time set 0
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/reload
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/slag reloadModels
+/kjs hand
+/slag reloadModels
+/gamemode spectator
+/tp 4944 0 -3072
+/gamemode creative
+/kjs hand
+/reload
+/slag reloadModels
+/reloac
+/reload
+/tick sprint 60s
+/tick sprint 1d
+/weather clear
+/gamemode survival
 /gamemode creative
