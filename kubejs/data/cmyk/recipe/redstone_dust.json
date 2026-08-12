@@ -1,12 +1,72 @@
 {
-  "type": "slag:table_casting",
-  "cast": "slag:cast/plates",
+  "type": "manual_labour:manual_assembly",
   "ingredient": {
-    "amount": 72,
-    "id": "slag:molten_redstone"
+    "item": "minecraft:iron_ingot"
   },
-  "result": {
-    "count": 1,
-    "id": "minecraft:redstone"
-  }
+  "transitional_item": {
+    "id": "minecraft:iron_ingot"
+  },
+  "loops": 1,
+  "sequence": [
+    {
+      "type": "manual_labour:workstone",
+      "tool_use": "consume",
+      "ingredients": [
+        { "item": "minecraft:iron_ingot" },
+        { "item": "minecraft:iron_ingot" }
+      ],
+      "results": [
+        { "id": "minecraft:iron_ingot" }
+      ]
+    },
+    {
+      "type": "manual_labour:workstone",
+      "tool_use": "consume",
+      "ingredients": [
+        { "item": "minecraft:iron_ingot" },
+        { "item": "minecraft:iron_ingot" }
+      ],
+      "results": [
+        { "id": "minecraft:iron_ingot" }
+      ]
+    },
+    {
+      "type": "manual_labour:workstone",
+      "tool_use": "consume",
+      "ingredients": [
+        { "item": "minecraft:iron_ingot" },
+        { "item": "minecraft:stick" }
+      ],
+      "results": [
+        { "id": "minecraft:iron_ingot" }
+      ]
+    },
+    {
+      "type": "manual_labour:workstone",
+      "tool_use": "consume",
+      "ingredients": [
+        { "item": "minecraft:iron_ingot" },
+        { "item": "minecraft:stick" }
+      ],
+      "results": [
+        { "id": "minecraft:iron_ingot" }
+      ]
+    },
+    {
+      "type": "manual_labour:workstone",
+      "tool_use": "damage",
+      "ingredients": [
+        { "item": "minecraft:iron_ingot" },
+        { "tag": "manual_labour:hammers" }
+      ],
+      "results": [
+        { "id": "minecraft:iron_pickaxe" }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:iron_pickaxe"
+    }
+  ]
 }

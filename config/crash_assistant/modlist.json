@@ -450,13 +450,13 @@
     "curseForgeHash": 1129925363,
     "modrinthHash": "492d597ca216f9d099be112e77a9a5c7ed138770"
   },
-  "manual_labour-1.21.1-2.1.2.jar": {
-    "jarName": "manual_labour-1.21.1-2.1.2.jar",
+  "manual_labour-1.21.1-2.2.1.jar": {
+    "jarName": "manual_labour-1.21.1-2.2.1.jar",
     "modId": "manual_labour",
     "name": "Manual Labour",
-    "version": "2.1.2",
-    "curseForgeHash": 3733835588,
-    "modrinthHash": "c23f38666f08ca003119e00ea0ca8a7b1e5e93c9"
+    "version": "2.2.1",
+    "curseForgeHash": 1023000399,
+    "modrinthHash": "6f97e59b45e4e7cf561f43d793c0824c0d3615c9"
   },
   "maxhealthfix-neoforge-1.21.1-21.1.4.jar": {
     "jarName": "maxhealthfix-neoforge-1.21.1-21.1.4.jar",

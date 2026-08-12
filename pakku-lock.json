@@ -2133,7 +2133,7 @@
             ]
         },
         {
-            "pakku_id": "Fjp1gIvZ6gKw9RDs",
+            "pakku_id": "eiq4H2DkBuYP388J",
             "type": "MOD",
             "slug": {
                 "curseforge": "manual-labour"
@@ -2147,7 +2147,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "manual_labour-1.21.1-2.1.2.jar",
+                    "file_name": "manual_labour-1.21.1-2.2.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2155,18 +2155,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8614/220/manual_labour-1.21.1-2.1.2.jar",
-                    "id": "8614220",
+                    "url": "https://edge.forgecdn.net/files/8629/588/manual_labour-1.21.1-2.2.1.jar",
+                    "id": "8629588",
                     "parent_id": "1642344",
                     "hashes": {
-                        "sha1": "c23f38666f08ca003119e00ea0ca8a7b1e5e93c9",
-                        "md5": "2e4aa25ae8ff0896910cd5776e7e6c17"
+                        "sha1": "6f97e59b45e4e7cf561f43d793c0824c0d3615c9",
+                        "md5": "5ada1e6d663b0cb4538b762dfd71256f"
                     },
                     "required_dependencies": [
                         "667299"
                     ],
-                    "size": 2266209,
-                    "date_published": "2026-08-10T06:01:20.307Z"
+                    "size": 2284642,
+                    "date_published": "2026-08-12T04:00:01.940Z"
                 }
             ]
         },
