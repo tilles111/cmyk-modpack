@@ -1,20 +1,3 @@
-/gamemode creative
-/time set 18000
-/gamemode survival
-/gamemode creative
-/gamemode survival
-/give Tilles modern_industrialization:steam_mining_drill
-/give Tilles coal 62
-/enchant Tilles minecraft:efficiency 5
-/time set 0
-/time set noon
-/gamemode survival
-/gamemode creative
-/gamemode survival
-/gamemode creative
-/gamemode survival
-/gamemode creative
-/time set 0
 /gamemode spectator\
 /gamemode spectator
 /gamemode creative
@@ -46,5 +29,22 @@
 /tick sprint 60s
 /tick sprint 1d
 /weather clear
+/gamemode survival
+/gamemode creative
+/tick sprint 1d
+/weather clear
+/gamemode spectator
+/gamemode creative
+/gamemode spectator
+/effect give Tilles minecraft:night_vision 100000
+/gamemode creative
+/gamemode survival
+/effect clear
+/gamemode creative
+/tick sprint 30s
+/tick sprint 1d
+/setblock ~ ~ ~ railcraft:steam
+/kjs hand
+/tick sprint 1d
 /gamemode survival
 /gamemode creative

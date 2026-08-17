@@ -13,6 +13,22 @@
     "curseForgeHash": 364277560,
     "modrinthHash": "d4d48bde7b92449f34281159232650d8dda28ad0"
   },
+  "ae2wtlib-19.5.1.jar": {
+    "jarName": "ae2wtlib-19.5.1.jar",
+    "modId": "ae2wtlib",
+    "name": "AE2WTLib",
+    "version": "19.5.1",
+    "curseForgeHash": 877254484,
+    "modrinthHash": "b1bee01393b15f1eb0f46d58862ef99234e1d337"
+  },
+  "ags_modernmarkings-0.0.1-1.21.1.jar": {
+    "jarName": "ags_modernmarkings-0.0.1-1.21.1.jar",
+    "modId": "ags_modernmarkings",
+    "name": "AGS ModernMarkings Mod",
+    "version": "0.0.1-1.21.1",
+    "curseForgeHash": 2979451713,
+    "modrinthHash": "c6e668e1d9fb5e8cf68e25a24e8a0396b2352720"
+  },
   "alternate_current-mc1.21-1.9.0.jar": {
     "jarName": "alternate_current-mc1.21-1.9.0.jar",
     "modId": "alternate_current",
@@ -36,6 +52,14 @@
     "version": "3.0.9+mc1.21",
     "curseForgeHash": 3551532297,
     "modrinthHash": "81cf0e668f991f83ac8820c386fbd6c9c3602246"
+  },
+  "appliedenergistics2-19.2.17.jar": {
+    "jarName": "appliedenergistics2-19.2.17.jar",
+    "modId": "ae2",
+    "name": "Applied Energistics 2",
+    "version": "19.2.17",
+    "curseForgeHash": 581628875,
+    "modrinthHash": "49c18d6a4af487957d7e5a6ad5dcbf71090b8e14"
   },
   "architects_palette-neoforge-1.21.1-1.4.0-beta.5.jar": {
     "jarName": "architects_palette-neoforge-1.21.1-1.4.0-beta.5.jar",
@@ -149,6 +173,14 @@
     "curseForgeHash": 947575198,
     "modrinthHash": "b6c70031b22396a87c1139ed29deae93e86f058b"
   },
+  "CTM-1.21-1.2.1+3.jar": {
+    "jarName": "CTM-1.21-1.2.1+3.jar",
+    "modId": "ctm",
+    "name": "ConnectedTexturesMod",
+    "version": "1.21-1.2.1+3",
+    "curseForgeHash": 2872335516,
+    "modrinthHash": "284232c08d3b999f05417761a3efba9b08ba20a7"
+  },
   "cupboard-1.21.1-3.9.jar": {
     "jarName": "cupboard-1.21.1-3.9.jar",
     "modId": "cupboard",
@@ -181,6 +213,14 @@
     "curseForgeHash": 250368856,
     "modrinthHash": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e"
   },
+  "dysoncubeproject-1.0.5.jar": {
+    "jarName": "dysoncubeproject-1.0.5.jar",
+    "modId": "dysoncubeproject",
+    "name": "Dyson Cube Project",
+    "version": "1.0.5",
+    "curseForgeHash": 4212502086,
+    "modrinthHash": "d44cd95808bfb583990829da776b69da95b97e6a"
+  },
   "elevatorid-neoforge-1.21.1-1.11.4.jar": {
     "jarName": "elevatorid-neoforge-1.21.1-1.11.4.jar",
     "modId": "elevatorid",
@@ -204,6 +244,14 @@
     "version": "1.1.2",
     "curseForgeHash": 706371018,
     "modrinthHash": "fee0be3ffe494189733ceaeb7163a38b03098ea5"
+  },
+  "ExtendedAE-1.21-2.2.35-neoforge.jar": {
+    "jarName": "ExtendedAE-1.21-2.2.35-neoforge.jar",
+    "modId": "extendedae",
+    "name": "ExtendedAE",
+    "version": "1.21-2.2.35-neoforge",
+    "curseForgeHash": 2144945934,
+    "modrinthHash": "e3521ca2567fabe0f0131cc923ec94dd99d6fa7b"
   },
   "extrasounds-1.5.6+1.21.1-neoforge.jar": {
     "jarName": "extrasounds-1.5.6+1.21.1-neoforge.jar",
@@ -260,6 +308,14 @@
     "version": "7.0.3",
     "curseForgeHash": 2808038058,
     "modrinthHash": "9563692efb708b6b568df27a01ec52f6311928ef"
+  },
+  "finite_water-1.21.1-1.0.0.jar": {
+    "jarName": "finite_water-1.21.1-1.0.0.jar",
+    "modId": "finite_water",
+    "name": "Finite Water",
+    "version": "1.0.0",
+    "curseForgeHash": 321618827,
+    "modrinthHash": "083193003dea12b911c4263f34a76f8ea8c282be"
   },
   "flerovium-neoforge-1.21.1-1.1.2-all.jar": {
     "jarName": "flerovium-neoforge-1.21.1-1.1.2-all.jar",
@@ -341,6 +397,14 @@
     "curseForgeHash": 3178451079,
     "modrinthHash": "c0910f9b975aaab8545ce950539748fb33d704d1"
   },
+  "Glodium-1.21-2.2-neoforge.jar": {
+    "jarName": "Glodium-1.21-2.2-neoforge.jar",
+    "modId": "glodium",
+    "name": "Glodium",
+    "version": "1.21-2.2-neoforge",
+    "curseForgeHash": 3996810828,
+    "modrinthHash": "9f61a3162665ad0b37f6f268339ac98097af1a87"
+  },
   "gnetum-3.3.6.jar": {
     "jarName": "gnetum-3.3.6.jar",
     "modId": "gnetum",
@@ -380,6 +444,30 @@
     "version": "0.3.3",
     "curseForgeHash": 3305623467,
     "modrinthHash": "5e9dda03c6142400b95dc3114675e07c943d554d"
+  },
+  "industrialforegoing-1.21-3.6.39.jar": {
+    "jarName": "industrialforegoing-1.21-3.6.39.jar",
+    "modId": "industrialforegoing",
+    "name": "Industrial Foregoing",
+    "version": "1.21-3.6.39",
+    "curseForgeHash": 1949253897,
+    "modrinthHash": "a653f5c2b56f51c82d008b473f2b89aeff5747fd"
+  },
+  "industrialhellscape-1.1.3.jar": {
+    "jarName": "industrialhellscape-1.1.3.jar",
+    "modId": "industrialhellscape",
+    "name": "Industrial Hellscape",
+    "version": "1.1.3",
+    "curseForgeHash": 3882087777,
+    "modrinthHash": "d20c88a1d6078adb3752feeb7c28758cf2b1f462"
+  },
+  "industrially_plated-1.1.0.jar": {
+    "jarName": "industrially_plated-1.1.0.jar",
+    "modId": "industrially_plated",
+    "name": "Industrially Plated",
+    "version": "1.1.0",
+    "curseForgeHash": 1298674142,
+    "modrinthHash": "623eb3661ece0ce94579f1113842eb2229d2e3e5"
   },
   "iris-neoforge-1.8.12+mc1.21.1.jar": {
     "jarName": "iris-neoforge-1.8.12+mc1.21.1.jar",
@@ -442,6 +530,14 @@
     "curseForgeHash": 557102447,
     "modrinthHash": "97212e45c963730bbfc7c44780df99317814c21b"
   },
+  "littlelogistics-mc1.21.1-v1.21.1.1-beta.2.jar": {
+    "jarName": "littlelogistics-mc1.21.1-v1.21.1.1-beta.2.jar",
+    "modId": "littlelogistics",
+    "name": "Little Logistics",
+    "version": "1.21.1.1-beta.2",
+    "curseForgeHash": 795494697,
+    "modrinthHash": "1512d6f6c60e4a1e4db577692d874e460d11652e"
+  },
   "lmft-1.1.1+1.21.9-neoforge.jar": {
     "jarName": "lmft-1.1.1+1.21.9-neoforge.jar",
     "modId": "lmft",
@@ -465,6 +561,14 @@
     "version": "21.1.4",
     "curseForgeHash": 1435868219,
     "modrinthHash": "56243df705c150933642f7108b0d882322147d63"
+  },
+  "mcjtylib-1.21-9.0.21.jar": {
+    "jarName": "mcjtylib-1.21-9.0.21.jar",
+    "modId": "mcjtylib",
+    "name": "McJtyLib",
+    "version": "1.21-9.0.21",
+    "curseForgeHash": 2736362090,
+    "modrinthHash": "ae0cadbb2c3f4fabc955e627f8bbefa281aa5d3f"
   },
   "Modern-Industrialization-2.5.6.jar": {
     "jarName": "Modern-Industrialization-2.5.6.jar",
@@ -586,6 +690,14 @@
     "curseForgeHash": 81278458,
     "modrinthHash": "d44335094cf2db64998cb3ee31e58d8c01e80b4a"
   },
+  "ppfluids-1.21.1-3.2.1.jar": {
+    "jarName": "ppfluids-1.21.1-3.2.1.jar",
+    "modId": "ppfluids",
+    "name": "Pretty Pipes: Fluids",
+    "version": "3.2.1",
+    "curseForgeHash": 4169007472,
+    "modrinthHash": "d6fef1925415596e3ad78e226781b42ecdd835b9"
+  },
   "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar": {
     "jarName": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
     "modId": "presencefootsteps",
@@ -593,6 +705,14 @@
     "version": "1.21.1-1.12.0-beta.1",
     "curseForgeHash": 2136896080,
     "modrinthHash": "71bd6de2b01441d92be1e109879b76b7750bd787"
+  },
+  "PrettyPipes-1.22.0-all.jar": {
+    "jarName": "PrettyPipes-1.22.0-all.jar",
+    "modId": "prettypipes",
+    "name": "PrettyPipes",
+    "version": "1.22.0",
+    "curseForgeHash": 1056016325,
+    "modrinthHash": "9b1886d39303cd7f295f743687318c0a28b5778c"
   },
   "prickle-neoforge-1.21.1-21.1.11.jar": {
     "jarName": "prickle-neoforge-1.21.1-21.1.11.jar",
@@ -610,6 +730,14 @@
     "curseForgeHash": 1538484394,
     "modrinthHash": "f73c3008321a9fb2da1151be9b49f0dfd006b6b5"
   },
+  "QuarkOddities-1.21.1.jar": {
+    "jarName": "QuarkOddities-1.21.1.jar",
+    "modId": "quarkoddities",
+    "name": "Quark Oddities",
+    "version": "1.21.1",
+    "curseForgeHash": 3371214977,
+    "modrinthHash": "45ed64b315f2cd3e1ef103b53faded6d45ec7117"
+  },
   "quick-pack-neoforge-1.4.0+1.21.1.jar": {
     "jarName": "quick-pack-neoforge-1.4.0+1.21.1.jar",
     "modId": "quick_pack",
@@ -617,6 +745,14 @@
     "version": "1.4.0",
     "curseForgeHash": 287092354,
     "modrinthHash": "a725dffc3ab2e1e96326296255b4cefcc49cab61"
+  },
+  "railcraft-reborn-1.21.1-1.2.10.jar": {
+    "jarName": "railcraft-reborn-1.21.1-1.2.10.jar",
+    "modId": "railcraft",
+    "name": "Railcraft Reborn",
+    "version": "1.2.10",
+    "curseForgeHash": 1052810409,
+    "modrinthHash": "e6bad517eed5d60923b2a0b28d9f7f83d7299f10"
   },
   "rechiseled-1.2.5-neoforge-mc1.21.jar": {
     "jarName": "rechiseled-1.2.5-neoforge-mc1.21.jar",
@@ -641,6 +777,30 @@
     "version": "1.5.0+1.21.1",
     "curseForgeHash": 1656313592,
     "modrinthHash": "e87eb734a2e549e73b91ad1dd0cfa024208e47cd"
+  },
+  "rftoolsbase-1.21-6.0.11.jar": {
+    "jarName": "rftoolsbase-1.21-6.0.11.jar",
+    "modId": "rftoolsbase",
+    "name": "RFToolsBase",
+    "version": "1.21-6.0.11",
+    "curseForgeHash": 1094452515,
+    "modrinthHash": "9614bdc12d6c633801b254a983d30dd4cbeb5aee"
+  },
+  "rftoolsstorage-1.21-6.0.5.jar": {
+    "jarName": "rftoolsstorage-1.21-6.0.5.jar",
+    "modId": "rftoolsstorage",
+    "name": "RFToolsStorage",
+    "version": "1.21-6.0.5",
+    "curseForgeHash": 212969594,
+    "modrinthHash": "90334692c4f7efb1c17b5492bf00421100222b80"
+  },
+  "rftoolsutility-1.21-7.0.12.jar": {
+    "jarName": "rftoolsutility-1.21-7.0.12.jar",
+    "modId": "rftoolsutility",
+    "name": "RFToolsUtility",
+    "version": "1.21-7.0.12",
+    "curseForgeHash": 2848372387,
+    "modrinthHash": "d82b4c55d7754176a59003098a0fe90667f0e52a"
   },
   "rhino-2101.2.8-build.91.jar": {
     "jarName": "rhino-2101.2.8-build.91.jar",
@@ -769,6 +929,22 @@
     "version": "1.1.23+b",
     "curseForgeHash": 3893519367,
     "modrinthHash": "21a176b9e092d85f96bf99e16b6371427b279044"
+  },
+  "TiledCauldron-1.21.1-6.0.jar": {
+    "jarName": "TiledCauldron-1.21.1-6.0.jar",
+    "modId": "tiled_cauldron",
+    "name": "Tiled Cauldron",
+    "version": "6.0",
+    "curseForgeHash": 2310751372,
+    "modrinthHash": "3b7c0878260575925b63099a07993473c840fcb3"
+  },
+  "titanium-1.21-4.0.45.jar": {
+    "jarName": "titanium-1.21-4.0.45.jar",
+    "modId": "titanium",
+    "name": "Titanium",
+    "version": "4.0.45",
+    "curseForgeHash": 1017383991,
+    "modrinthHash": "c718d4d8713b83964f9b8feea4443a25feb84fc9"
   },
   "toofast-1.21.0-0.4.3.6.jar": {
     "jarName": "toofast-1.21.0-0.4.3.6.jar",
