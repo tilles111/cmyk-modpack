@@ -142,3 +142,6 @@ config/iris.properties
 config/zfastnoise.mixin.properties
 win_event1786524427477.txt
 /.mixin.out
+command_history.txt
+config/iris.properties
+config/zfastnoise.mixin.properties

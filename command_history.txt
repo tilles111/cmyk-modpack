@@ -1,7 +1,3 @@
-/gamemode spectator\
-/gamemode spectator
-/gamemode creative
-/gamemode survival
 /gamemode creative
 /gamemode spectator
 /gamemode creative
@@ -48,3 +44,7 @@
 /tick sprint 1d
 /gamemode survival
 /gamemode creative
+/kill
+/enigmatic_graves Tilles restore
+/kill
+/fill ~-20 ~-5 ~-20 ~20 ~ ~20 air

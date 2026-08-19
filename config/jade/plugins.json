@@ -72,6 +72,9 @@
   "ftbquests": {
     "barrier": true
   },
+  "enigmaticgraves": {
+    "grave": true
+  },
   "quark": {
     "oretoise_eating_cooldown": true
   },
@@ -93,6 +96,10 @@
   "extendedae": {
     "jade_chamber": true,
     "jade_wireless": true
+  },
+  "occultism": {
+    "foliot": true,
+    "sacrificial": true
   },
   "ae2": {
     "part_icon": true,
