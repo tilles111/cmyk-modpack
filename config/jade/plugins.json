@@ -75,9 +75,6 @@
   "enigmaticgraves": {
     "grave": true
   },
-  "quark": {
-    "oretoise_eating_cooldown": true
-  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,
@@ -88,6 +85,9 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
+  },
+  "portabletanks": {
+    "portable_tank_component": true
   },
   "modern_industrialization": {
     "overclock": true,
@@ -112,5 +112,8 @@
     "power_storage": true,
     "crafting_monitor": true,
     "part_name": true
+  },
+  "quark": {
+    "oretoise_eating_cooldown": true
   }
 }

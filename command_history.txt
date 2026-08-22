@@ -1,9 +1,3 @@
-/gamemode creative
-/gamemode spectator
-/gamemode creative
-/time set 0
-/gamemode survival
-/gamemode creative
 /gamemode survival
 /gamemode creative
 /reload
@@ -48,3 +42,9 @@
 /enigmatic_graves Tilles restore
 /kill
 /fill ~-20 ~-5 ~-20 ~20 ~ ~20 air
+/gamemode survival
+/damage Tilles 18
+/gamemode creative
+/enchant Tilles minecraft:riptide 3
+/locate biome minecraft:swamp
+/tp @s -1106 74 2877

@@ -577,42 +577,6 @@
             ]
         },
         {
-            "pakku_id": "7GrQ5RCk2KOUmWR3",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "brick-and-mortar"
-            },
-            "name": {
-                "curseforge": "Brick & Mortar"
-            },
-            "id": {
-                "curseforge": "1557514"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "brick_and_mortar-neoforge-1.21.1-1.2.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8289/573/brick_and_mortar-neoforge-1.21.1-1.2.1.jar",
-                    "id": "8289573",
-                    "parent_id": "1557514",
-                    "hashes": {
-                        "sha1": "2e38a18b4cef4128cf4c5ed42cf6015ebd72a51a",
-                        "md5": "a56188e73fa4b040ef9fdeed12bc8406"
-                    },
-                    "required_dependencies": [],
-                    "size": 1735029,
-                    "date_published": "2026-06-20T22:47:32.160Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "zkP7gdYOvkwou0xv",
             "type": "MOD",
             "slug": {
@@ -683,6 +647,42 @@
                     "required_dependencies": [],
                     "size": 1163890,
                     "date_published": "2024-09-16T17:18:01.157Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Ya14KVCv0H8DIwFh",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "comfortable-campfires"
+            },
+            "name": {
+                "curseforge": "Comfortable Campfires"
+            },
+            "id": {
+                "curseforge": "1172718"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "comfortable_campfires-2.0.1+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7678/521/comfortable_campfires-2.0.1+1.21.1-neoforge.jar",
+                    "id": "7678521",
+                    "parent_id": "1172718",
+                    "hashes": {
+                        "sha1": "75f8594646ad46e160c0d609ceeb5f8ca1671692",
+                        "md5": "1162370b9bc938ad7302061a9ce6fdcb"
+                    },
+                    "required_dependencies": [],
+                    "size": 322032,
+                    "date_published": "2026-02-25T21:36:32.820Z"
                 }
             ]
         },
@@ -3648,6 +3648,42 @@
                     "required_dependencies": [],
                     "size": 314940,
                     "date_published": "2026-06-18T19:33:20.680Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "zYD7aLBz0dvqTlRx",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "patchouli"
+            },
+            "name": {
+                "curseforge": "Patchouli"
+            },
+            "id": {
+                "curseforge": "306770"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Patchouli-1.21.1-93-NEOFORGE.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7730/942/Patchouli-1.21.1-93-NEOFORGE.jar",
+                    "id": "7730942",
+                    "parent_id": "306770",
+                    "hashes": {
+                        "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140",
+                        "md5": "8178d65cd07dd7a646446729058ae2bf"
+                    },
+                    "required_dependencies": [],
+                    "size": 646777,
+                    "date_published": "2026-03-08T20:49:54.427Z"
                 }
             ]
         },

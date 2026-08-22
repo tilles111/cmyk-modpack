@@ -125,14 +125,6 @@
     "curseForgeHash": 1027207807,
     "modrinthHash": "bc86c776779b16dec386f4b667ff46d9e2ecb88d"
   },
-  "brick_and_mortar-neoforge-1.21.1-1.2.1.jar": {
-    "jarName": "brick_and_mortar-neoforge-1.21.1-1.2.1.jar",
-    "modId": "brick_and_mortar",
-    "name": "Brick and Mortar",
-    "version": "1.2.1",
-    "curseForgeHash": 2941292521,
-    "modrinthHash": "2e38a18b4cef4128cf4c5ed42cf6015ebd72a51a"
-  },
   "bwncr-neoforge-1.21.1-3.20.4.jar": {
     "jarName": "bwncr-neoforge-1.21.1-3.20.4.jar",
     "modId": "bwncr",
@@ -156,6 +148,14 @@
     "version": "15.0.140",
     "curseForgeHash": 1440957232,
     "modrinthHash": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+  },
+  "comfortable_campfires-2.0.1+1.21.1-neoforge.jar": {
+    "jarName": "comfortable_campfires-2.0.1+1.21.1-neoforge.jar",
+    "modId": "comfortable_campfires",
+    "name": "Comfortable Campfires",
+    "version": "2.0.0+1.21.1",
+    "curseForgeHash": 2816027748,
+    "modrinthHash": "75f8594646ad46e160c0d609ceeb5f8ca1671692"
   },
   "configured-neoforge-1.21.1-2.6.3.jar": {
     "jarName": "configured-neoforge-1.21.1-2.6.3.jar",
@@ -557,6 +557,14 @@
     "curseForgeHash": 3192127848,
     "modrinthHash": "3cb954a19cf5d958f3e83842657bda665f3f4d37"
   },
+  "Kiwi-1.21.1-NeoForge-15.8.7.jar": {
+    "jarName": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+    "modId": "kiwi",
+    "name": "Kiwi Library",
+    "version": "15.8.7+neoforge",
+    "curseForgeHash": 4262264867,
+    "modrinthHash": "d5c1d9f814bf146459f6e5e169c744c3e5bc184e"
+  },
   "kotlinforforge-5.12.0-all.jar": {
     "jarName": "kotlinforforge-5.12.0-all.jar",
     "curseForgeHash": 1773047602,
@@ -601,6 +609,14 @@
     "version": "1.8.2",
     "curseForgeHash": 2407022906,
     "modrinthHash": "d1f7c638fac5192e01b1873f27e694a3c262ad11"
+  },
+  "Lychee-1.21.1-NeoForge-6.5.3.jar": {
+    "jarName": "Lychee-1.21.1-NeoForge-6.5.3.jar",
+    "modId": "lychee",
+    "name": "Lychee Tweaker",
+    "version": "6.5.3+neoforge",
+    "curseForgeHash": 2519113158,
+    "modrinthHash": "c053488319689def80a6803586c2f7a7d82a44d8"
   },
   "malum-1.21.1-1.8.2.jar": {
     "jarName": "malum-1.21.1-1.8.2.jar",
@@ -754,6 +770,14 @@
     "curseForgeHash": 212230890,
     "modrinthHash": "ae12a64a5763c701325b8ca5bf6729f645a427e7"
   },
+  "Patchouli-1.21.1-93-NEOFORGE.jar": {
+    "jarName": "Patchouli-1.21.1-93-NEOFORGE.jar",
+    "modId": "patchouli",
+    "name": "Patchouli",
+    "version": "1.21.1-93-NEOFORGE",
+    "curseForgeHash": 203243708,
+    "modrinthHash": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140"
+  },
   "Perception-NEOFORGE-0.2.1+1.21.1.jar": {
     "jarName": "Perception-NEOFORGE-0.2.1+1.21.1.jar",
     "modId": "perception",
@@ -769,6 +793,14 @@
     "version": "9.9.2",
     "curseForgeHash": 81278458,
     "modrinthHash": "d44335094cf2db64998cb3ee31e58d8c01e80b4a"
+  },
+  "portabletanks-1.1.7-neoforge-mc1.21.jar": {
+    "jarName": "portabletanks-1.1.7-neoforge-mc1.21.jar",
+    "modId": "portabletanks",
+    "name": "Portable Tanks",
+    "version": "1.1.7",
+    "curseForgeHash": 4021750553,
+    "modrinthHash": "882745b502d48cae19a836c7d58332dbf86f170f"
   },
   "ppfluids-1.21.1-3.2.1.jar": {
     "jarName": "ppfluids-1.21.1-3.2.1.jar",
